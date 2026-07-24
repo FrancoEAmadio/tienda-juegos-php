@@ -1,0 +1,7 @@
+con XAMPP activo en htdocs
+
+http://localhost/gamefy
+
+Usuario: admin
+
+Contraseña: 1234
